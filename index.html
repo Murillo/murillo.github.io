@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,60 +9,66 @@
 </head>
 <body>
     <header>
-        <img src="https://avatars.githubusercontent.com/u/624971?v=4" alt="Foto de Perfil">
-        <h1>Murillo Grübler</h1>
-        <div class="social-links">
-            <a href="https://github.com/murillo" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.youtube.com/@murillogrubler" target="_blank"><i class="fab fa-youtube"></i></a>
-            <a href="https://www.linkedin.com/in/murillo-grubler/en" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-            <a href="http://twitter.com/msgrubler" target="_blank"><i class="fab fa-twitter"></i></a>
-            <a href="https://medium.com/@msgrubler" target="_blank"><i class="fab fa-medium"></i></a>
+        <img src="https://avatars.githubusercontent.com/u/624971?v=4" alt="Murillo Grübler" width="84" height="84">
+        <div>
+            <h1>Murillo Grübler</h1>
+            <p>Senior Software Engineer</p>
         </div>
+        <nav aria-label="Social profiles">
+            <a href="https://github.com/murillo" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@murillogrubler" aria-label="YouTube" title="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/murillo-grubler/?locale=en-US" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="http://twitter.com/msgrubler" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+            <a href="https://medium.com/@msgrubler" aria-label="Medium" title="Medium"><i class="fab fa-medium" aria-hidden="true"></i></a>
+        </nav>
     </header>
-    <div class="container">
-        <div class="grid">
-            <div class="grid-item">
-                <a href="https://substancesgame.azurewebsites.net/" target="_blank">
-                    <img src="library/images/substances-game.png" alt="Substances Game image" class="image-work">
+    <main>
+        <section>
+            <h2>Personal projects</h2>
+            <div class="projects">
+                <a href="https://substancesgame.azurewebsites.net/" target="_blank" rel="noopener">
+                    <img src="library/images/substances-game.png" width="300" height="180" alt="">
+                    <small>C# · MonoGame</small>
                     <h3>Substances Game</h3>
-                    <p>It is a game developed in C# with Monogame. Players must select the largest combination of chemical substances from the available elements on the screen.</p>
+                    <p>Combine the elements on screen to create as many chemical compounds as you can.</p>
                 </a>
-            </div>
-            <div class="grid-item">
-                <a href="https://happy-rock-0df002703.4.azurestaticapps.net" target="_blank">
-                    <img src="library/images/human-invaders-web.png" alt="Human Invaders Web image" class="image-work">
-                    <h3>Human Invaders Web (In progress)</h3>
-                    <p>Human Invaders is an exciting web game that runs in any browser, developed with three.js. Players aim to destroy human space shuttles in rapid action using various weapons.</p>
+                <a href="https://happy-rock-0df002703.4.azurestaticapps.net" target="_blank" rel="noopener">
+                    <img src="library/images/human-invaders-web.png" width="300" height="180" alt="">
+                    <small>Three.js</small>
+                    <h3>Human Invaders Web</h3>
+                    <p>Fight off human spacecraft with a range of weapons in this browser game.</p>
                 </a>
-            </div>
-            <div class="grid-item">
-                <a href="https://youtu.be/BFKXq9dbfr8" target="_blank">
-                    <img src="library/images/human-invaders-mobile.png" alt="Human Invaders Mobile image" class="image-work">
+                <a href="https://youtu.be/BFKXq9dbfr8" target="_blank" rel="noopener">
+                    <img src="library/images/human-invaders-mobile.png" width="300" height="180" alt="">
+                    <small>C# · XNA</small>
                     <h3>Human Invaders Mobile</h3>
-                    <p>It is an mobile game developed for Windows Phone using C# and XNA. Players have to destroy human Space Shuttles in fast-paced action, utilizing various weapons and power-ups.</p>
+                    <p>Watch how weapons and power-ups help you take down human spacecraft in the Windows Phone version.</p>
                 </a>
             </div>
-        </div>
-        <div class="articles">
-            <div class="article">
-                <a href="https://medium.com/brasil-ai/entendendo-o-funcionamento-de-uma-rede-neural-artificial-4463fcf44dd0" target="_blank">
-                    <h3>Entendendo o funcionamento de uma Rede Neural Artificial (Portuguese)</h3>
-                    <p>Rede Neural Artificial (RNA) pode ser definida como uma estrutura complexa interligada por elementos de processamento simples (neurônios)…</p>
-                </a>
+        </section>
+        <section class="resume" id="curriculo">
+            <div>
+                <h2>Résumé</h2>
+                <p>I’ve worked as a software engineer in Brazil and Germany. I’ve also led development on a project for an S&amp;P 500 company.</p>
+                <p>In my spare time, I build games with C# and MonoGame and develop browser games with Three.js. I also write about neural networks and computer vision.</p>
             </div>
-            <div class="article">
-                <a href="https://medium.com/brasil-ai/analisando-imagens-com-computer-vision-api-da-microsoft-520ef28d8eaf" target="_blank">
-                    <h3>Analisando imagens com Computer Vision API da Microsoft (Portuguese)</h3>
-                    <p>Seguindo a série de artigos sobre serviços cognitivos, esse artigo abordará outra ferramenta da Microsoft para análise de imagens, o…</p>
-                </a>
-            </div>
-            <div class="article">
-                <a href="https://medium.com/brasil-ai/classificando-imagens-com-o-custom-vision-da-microsoft-c6ee54aba953" target="_blank">
-                    <h3>Classificando imagens com o Custom Vision da Microsoft (Portuguese)</h3>
-                    <p>Identificando determinados personagens do filme Star Wars.</p>
-                </a>
-            </div>
-        </div>
-    </div>
+            <a href="https://www.linkedin.com/in/murillo-grubler/?locale=en-US" target="_blank" rel="noopener">View my LinkedIn profile ↗</a>
+        </section>
+        <section class="articles">
+            <h2>Articles in Portuguese</h2>
+            <a href="https://medium.com/brasil-ai/entendendo-o-funcionamento-de-uma-rede-neural-artificial-4463fcf44dd0" target="_blank" rel="noopener">
+                <h3>How artificial neural networks work</h3>
+                <p>How connected neurons process information.</p>
+            </a>
+            <a href="https://medium.com/brasil-ai/analisando-imagens-com-computer-vision-api-da-microsoft-520ef28d8eaf" target="_blank" rel="noopener">
+                <h3>Analyzing images with Microsoft’s Computer Vision API</h3>
+                <p>Learn how to use the API to identify what’s in an image.</p>
+            </a>
+            <a href="https://medium.com/brasil-ai/classificando-imagens-com-o-custom-vision-da-microsoft-c6ee54aba953" target="_blank" rel="noopener">
+                <h3>Classifying images with Microsoft Custom Vision</h3>
+                <p>An image classification example using Star Wars characters.</p>
+            </a>
+        </section>
+    </main>
 </body>
 </html>
